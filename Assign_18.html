@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABES College Admission 2026</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #ffffff;
+      color: #111111;
+    }
+    header, footer {
+      background-color: #192478;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 16px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    main {
+      max-width: 720px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+    h2 {
+      font-size: 26px;
+      margin-bottom: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 28px;
+    }
+    caption {
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    thead th {
+      background-color: #e6eaf5;
+    }
+    fieldset {
+      border: 1px solid #444;
+      padding: 16px 20px;
+    }
+    .form-group {
+      margin-bottom: 14px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+    }
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: 16px;
+      padding: 6px 8px;
+      border: 1px solid #555;
+    }
+    input[type="text"],
+    input[type="email"] {
+      width: 300px;
+      max-width: 100%;
+    }
+    textarea {
+      width: 100%;
+      height: 110px;
+      box-sizing: border-box;
+    }
+    button {
+      padding: 6px 14px;
+      font-size: 16px;
+    }
+    footer p {
+      margin: 0;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ABES Engineering College Admission 2026</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Courses and Fees</h2>
+      <table>
+        <caption>Available Courses</caption>
+        <thead>
+          <tr>
+            <th scope="col">Course</th>
+            <th scope="col">Seats</th>
+            <th scope="col">Fees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>&#8377;90,000</td>
+          </tr>
+          <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td>&#8377;45,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading" class="sr-only" style="display:none;">Application Form</h2>
+      <form action="submit.php" method="post">
+        <fieldset>
+          <legend>Application Form</legend>
+
+          <div class="form-group">
+            <label for="stu-name">Name:</label>
+            <input type="text" id="stu-name" name="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="stu-email">Email:</label>
+            <input type="email" id="stu-email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="stu-course">Course:</label>
+            <select id="stu-course" name="course" required>
+              <option value="B.Tech CSE">B.Tech CSE</option>
+              <option value="BCA">BCA</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="stu-statement">Statement:</label>
+            <textarea id="stu-statement" name="statement" required></textarea>
+          </div>
+
+          <button type="submit">Apply</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ABES Engineering College</p>
+  </footer>
+</body>
+</html>
